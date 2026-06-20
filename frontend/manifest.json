@@ -1,0 +1,12 @@
+﻿{
+  "name": "WMS DUNAN",
+  "short_name": "WMS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "./assets/icon.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./favicon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

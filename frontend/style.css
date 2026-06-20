@@ -1,0 +1,18 @@
+﻿/* ===== WMS DUNAN theme ===== */
+:root {
+  --bs-primary: #0f766e;
+  --bs-primary-rgb: 15, 118, 110;
+}
+body { font-size: 14px; }
+.navbar-brand img { background: #fff; }
+.card { border-radius: 8px; }
+.card-title { font-weight: 600; }
+.table-sm > :not(caption) > * > * { padding: .35rem .5rem; }
+.badge.text-bg-secondary { font-weight: 500; }
+#navRight .badge { font-size: 11px; }
+.list-group-item { padding: .35rem .6rem; }
+.list-group-item span.id { color: #6c757d; font-size: 12px; margin-left: 4px; }
+@media (max-width: 768px) {
+  .navbar-brand span { display: none; }
+  .card { margin-bottom: 12px; }
+}
